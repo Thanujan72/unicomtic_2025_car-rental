@@ -1,0 +1,35 @@
+:root {
+    --cynex-blue: #0A2472;
+    --cynex-silver: #ccc; /* or your desired silver tone */
+    --cynex-blue-gradient: linear-gradient(90deg, #0A2472 0%, #0a3b8a 100%);
+}
+
+.text-cynex-blue {
+    color: var(--cynex-blue) !important;
+}
+
+.bg-cynex-blue {
+    background-color: var(--cynex-blue) !important;
+}
+
+.btn-cynex-primary {
+    background: var(--cynex-blue);
+    color: #fff;
+    border: none;
+}
+
+    .btn-cynex-primary:hover {
+        background: #0a3b8a;
+        color: #fff;
+    }
+
+.btn-cynex-secondary {
+    background-color: transparent;
+    color: var(--cynex-blue);
+    border: 2px solid var(--cynex-blue);
+}
+
+    .btn-cynex-secondary:hover {
+        background-color: var(--cynex-blue);
+        color: #fff;
+    }
